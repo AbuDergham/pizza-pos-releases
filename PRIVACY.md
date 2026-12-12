@@ -1,6 +1,6 @@
 # سياسة الخصوصية — Pizza POS
 
-آخر تحديث: 12 كانون الأول 2026
+آخر تحديث: 13 كانون الأول 2026
 
 **Pizza POS** برنامج كاشير لمحلات البيتزا، بيشتغل على كمبيوتر المحل. كل بيانات المحل (المنيو، الطلبات، التقارير، الإعدادات،
 وأسماء وأرقام الزباين إذا انسجّلت للتوصيل أو الولاء) محفوظة على هاد الكمبيوتر.
@@ -9,9 +9,9 @@
 
 - إذا صاحب المحل ربط حساب جوجل تبعه، البرنامج بيرفع نسخة احتياطية من بيانات المحل على **Google Drive تبع نفس الحساب**،
   بمجلد اسمه **"Pizza POS Backup"**.
-- البرنامج بيطلب هالأذونات بس:
-  - `drive.file`: بيوصل **للملفات اللي هو عملها**، وما بيشوف ولا بيعدّل أي ملف ثاني بالـ Drive.
-  - `openid` و`email`: عشان يعرض بالإعدادات أي حساب مربوط ("مربوط بـ …"). الإيميل ما بيستعمل لإشي ثاني.
+- البرنامج بيطلب إذن واحد بس: `drive.file`. هاد الإذن بيوصل **للملفات اللي هو عملها**، وما بيشوف ولا بيعدّل أي ملف ثاني
+  بالـ Drive.
+- البرنامج بيقرأ إيميل الحساب من Drive عشان يعرض بالإعدادات أي حساب مربوط ("مربوط بـ …"). الإيميل ما بيستعمل لإشي ثاني.
 - البرنامج بيرفع النسخ، وبيمسح النسخ القديمة اللي هو عملها (بيضل آخر 10، ونسخة من كل يوم لآخر 30 يوم)، وبينزّل نسخة لما صاحب
   المحل يطلب استرجاع.
 - إذن الدخول بينحفظ مشفّر على كمبيوتر المحل بس.
@@ -31,7 +31,7 @@
 
 # Privacy Policy — Pizza POS
 
-Last updated: December 12, 2026
+Last updated: December 13, 2026
 
 **Pizza POS** is a point-of-sale app for pizza shops that runs on the shop's own computer. All shop data (menu, orders,
 reports, settings, and customer names and phone numbers when recorded for delivery or loyalty) is stored on that computer.
@@ -40,10 +40,10 @@ reports, settings, and customer names and phone numbers when recorded for delive
 
 - If the shop owner connects their Google account, the app uploads a backup of the shop's data to **that same account's
   Google Drive**, in a folder named **"Pizza POS Backup"**.
-- The app requests only these scopes:
-  - `drive.file`: it can access **only the files it created**, and cannot see or change any other file in the Drive.
-  - `openid` and `email`: to show in the settings which account is connected. The email address is not used for
-    anything else.
+- The app requests a single scope, `drive.file`: it can access **only the files it created**, and cannot see or change
+  any other file in the Drive.
+- The app reads the account's email address from Drive to show in the settings which account is connected. The email
+  address is not used for anything else.
 - The app uploads backups, deletes older backups it created (keeping the newest 10 and one per day for the last 30 days),
   and downloads a backup when the owner asks to restore one.
 - The sign-in token is stored encrypted on the shop's computer only.
